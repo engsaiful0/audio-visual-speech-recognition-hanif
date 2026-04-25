@@ -1,0 +1,16 @@
+data:
+  root_dir: dataset
+  train_speakers: 8
+  sample_rate: 16000
+  video_size: 96
+
+model:
+  hidden_dim: 256
+
+train:
+  batch_size: 8
+  num_workers: 2
+  epochs: 30
+  lr: 0.001
+  checkpoint_dir: checkpoints
+
